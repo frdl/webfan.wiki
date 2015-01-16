@@ -4,8 +4,8 @@
 [Required] Properties:
 * Config Directory
 * Data Directory
-* Tmp Directory
-* cache Directory
+* Temp Directory
+* Cache Directory
 * Httpd Webdirectory (DOCUMENT_ROOT)
 * Serverfile *.endpoint.php
 * * Psr-8 Autoloaders-Mapping
