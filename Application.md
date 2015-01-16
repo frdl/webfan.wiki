@@ -10,6 +10,8 @@
 * Serverfile *.endpoint.php
 * * Psr-8 Autoloaders-Mapping
 * * Call Router / Invoke Routing
+* Hosts
+* Routes (Host / Directory => Controller mapping) 
 
 Exceptions:
 * PragmaMx CMS : implements [\frdl\webfan\Config\Install\Installable](https://github.com/frdl/webfan/blob/master/lib/frdl/webfan/Config/Install/Installable.php)
