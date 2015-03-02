@@ -39,6 +39,9 @@ Overloaded callables of frdl\webfan\App will return $this or self::God() to prep
 The (at this point of development) most important class, the autoloader **frdl\webfan\Autoloading\SourceLoader**  provides the method "j" returning \webfan\App::God(), where \webfan\App is an alias for \frdl\webfan\App.
 Each class of this shamework SHOULD provide the method "j". This method MUST return the singletone instance of \webfan\App.
 
+**Note: ** "Mapped functions" (added by ->addFunc($name, \Closure $func) ) are called when overloading too, BUT they return NOT the App singletone instance but the return values returned by the assigned function as excpected.
+
+
 
 Avoid rough-handling the overloading system, better refer to another classes callable than to extend the App class itself.
 Use the class aliasing mapping with care! It is meant to provide a little plugin mechanism:
