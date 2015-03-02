@@ -8,3 +8,8 @@ The [frdl\webfan\Autoloading\SourceLoader](https://github.com/frdl/webfan/blob/m
 
 [Example file](https://github.com/frdl/webfan/blob/master/tests/boots.endpoint.test.cli.php)
 
+## Methods
+
+
+**Note: ** The remote RPC autoloading is a [stream wrapper registered by the App class](https://github.com/frdl/webfan/wiki/Streams-Map), wich is a stream wrapper itself in this case and wich delegates the streaming methods to the plugged aliased classes, webfan\Loader in the case of autoloading source.
+
