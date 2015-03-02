@@ -1,4 +1,4 @@
-# Introduction
+# Introduction (WTF)
 The class [frdl\webfan\App](https://github.com/frdl/webfan/blob/master/lib/frdl/webfan/App.php) supports the following construct by method overloading:
 
 `<?php`
