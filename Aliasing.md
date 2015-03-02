@@ -1,4 +1,4 @@
-# Aliasing map
+# Aliasing mapping
 This package uses "**classes aliasing as a plugin system possibility**".
 
 
@@ -9,4 +9,5 @@ This shamework MAY provide a set of default classes associated with the alias na
 The alias names MUST be used among the applicatios instead of the default classes classnames.
 An application composer developer MAY define other classes than the default ones but they MUST provide the same functionality and methodnames as the corresponding default classes.
 The frdl/webfan team SHOULD provide interfaces to implement and/or abstract classes to extend, which, if present, the custom aliased classes MUST use to provide a valid plugin. 
- 
+
+## Aliasing map
