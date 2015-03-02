@@ -5,5 +5,5 @@
 Package Installation
 Package Plugging
 Application Building
-Autoloading
+"Autoloading":https://github.com/frdl/webfan/wiki/Autoloading
 "Lambada Overloading Syntax":https://github.com/frdl/webfan/wiki/%22%60Lambada-Overloading-Syntax%60%22
