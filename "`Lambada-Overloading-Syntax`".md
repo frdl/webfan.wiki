@@ -1,7 +1,7 @@
 # Introduction (WTF)
 The class [frdl\webfan\App](https://github.com/frdl/webfan/blob/master/lib/frdl/webfan/App.php) supports the following construct:
 
-    ` 
+` 
       <?php
 
        frdl\webfan\App::God()
@@ -15,7 +15,7 @@ The class [frdl\webfan\App](https://github.com/frdl/webfan/blob/master/lib/frdl/
       ->{'$'}('-i!', array( new \ExampleNamespace\ExampleClass(),'run'))
 
       ->{'-i!'}() 
-     `
+`
 [See /tests/Hello.World-Special.Syntax.ability.php](https://github.com/frdl/webfan/blob/master/tests/Hello.World-Special.Syntax.ability.php)
 
 
