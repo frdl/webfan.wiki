@@ -1,9 +1,12 @@
 *Application Composer*
 "Installation":https://github.com/frdl/webfan/wiki/Installation
 
-*Features and components*
+*Features*
 Package Installation
 Application Building
 "Autoloading":https://github.com/frdl/webfan/wiki/Autoloading
 "Lambada Overloading Syntax":https://github.com/frdl/webfan/wiki/%22%60Lambada-Overloading-Syntax%60%22
 "Aliasing":https://github.com/frdl/webfan/wiki/Aliasing
+
+*Components*
+"Command line processor":https://github.com/frdl/webfan/wiki/CLI
