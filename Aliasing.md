@@ -11,3 +11,17 @@ An application composer developer MAY define other classes than the default ones
 The frdl/webfan team SHOULD provide interfaces to implement and/or abstract classes to extend, which, if present, the custom aliased classes MUST use to provide a valid plugin. 
 
 ## Aliasing map
+
+**Autoloader**
+Alias:            webfan\Loader
+Default class:    frdl\webfan\Autoloading\SourceLoader          (pre-defined in App class)
+
+**Application Global Connector**
+Alias:            webfan\App
+Default class:    frdl\webfan\App                               (pre-defined in App class)
+
+**CLI cmd processor**
+Alias:            webfan\Terminal
+Default class:    frdl\aSQL\Engines\Terminal\aSQLCommand        (to define in mapping)
+
+
