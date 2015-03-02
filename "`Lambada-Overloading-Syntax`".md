@@ -1,19 +1,19 @@
 # Introduction (WTF)
 The class [frdl\webfan\App](https://github.com/frdl/webfan/blob/master/lib/frdl/webfan/App.php) supports the following construct:
 
-    `<?php`
+    `    <?php
 
-frdl\webfan\App::God()
+     frdl\webfan\App::God()
 
-->{'$'}('MyMethodIdentifier', 
+     ->{'$'}('MyMethodIdentifier', 
  
             (function($arg){$a = func_get_args(); echo $a[0];}) )
 
--> {'MyMethodIdentifier'}('Hello world')
+     -> {'MyMethodIdentifier'}('Hello world')
 
-->{'$'}('-i!', array( new \ExampleNamespace\ExampleClass(),'run'))
+     ->{'$'}('-i!', array( new \ExampleNamespace\ExampleClass(),'run'))
 
-->{'-i!'}() 
+     ->{'-i!'}() 
 
 [See /tests/Hello.World-Special.Syntax.ability.php](https://github.com/frdl/webfan/blob/master/tests/Hello.World-Special.Syntax.ability.php)
 
@@ -57,14 +57,14 @@ Indeed, one COULD say this was developed as for its own sake, here are some pro-
 + Build a language converter when/by calling overloaded methods?
      E.g. javascript/jquery:
 
-      namespace frdl\webfan;
+`      namespace frdl\webfan;`
 
-        class jQuery extends App{
-               public function __call($name, $arguments){
-    	             if($name !== '$' && substr($name,0,1) === '$'){
-                           //... insert jQuery interpreters/parsing flows...
-                      }
-               }
-           }
+        `class jQuery extends App{`
+               `public function __call($name, $arguments){`
+    	             `if($name !== '$' && substr($name,0,1) === '$'){`
+                           `//... insert jQuery interpreters/parsing flows...`
+                      `}`
+               `}`
+           `}`
 
-             jQuery::God()->{'$("#body").load("myFile.html").'}($arguments);
+             `jQuery::God()->{'$("#body").load("myFile.html").'}($arguments);`
