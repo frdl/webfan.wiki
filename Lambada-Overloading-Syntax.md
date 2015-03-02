@@ -27,11 +27,16 @@ It works, because we can use ->{'any?String'} curly brace to __call overloading 
 
 ## Method j - Singleton getter
 Overloaded callables of frdl\webfan\App will return $this or self::God() to prepare for Lambada syntax style.
-The (at this point of development) most important class, the autoloader **frdl\webfan\Autoloading\SourceLoader**  provides the method "j" returning \webfan\App::God().
+The (at this point of development) most important class, the autoloader **frdl\webfan\Autoloading\SourceLoader**  provides the method "j" returning \webfan\App::God(), where \webfan\App is an alias for \frdl\webfan\App.
 Each class of this shamework SHOULD provide the method "j". This method MUST return the singletone instance of \webfan\App.
 
 
 Avoid rough-handling the overloading system, better refer to another classes callable than to extend the App class itself.
 Use the class aliasing mapping with care! It is meant to provide a little plugin mechanism:
 + Alias names SHOULD be defined by the core and not implementation code!
-+ The plugged real existing class should implement an certain interface or extend a certain abstract or wrapping class. 
++ The plugged real existing class SHOULD implement an certain **feature interface** or extend a certain abstract or wrapping class. 
+
+## God
+\webfan\App::God returns the App classes singletone instance and remembers that God classes are considered as antipattern in most (or all?) cases.
+In our case God just refers to a method (getInstance, an alias again), and the App class MUST NOT be used as a God class, but it SHOULD be the application wide accessible singletone class to access, refer to, map and use all the significant classes used during the application flow and make them accessible in any/every scope of the application flow.
+All in all it could be called a Plugin-Interface/Mapping-Manager/Reference-Connector, or something like that... . 
