@@ -1,4 +1,4 @@
-# Lambada Overloading Syntax
+# Lambada Overloading Syntax Conventions
 The class [frdl\webfan\App](https://github.com/frdl/webfan/blob/master/lib/frdl/webfan/App.php) supports the following construct by method overloading:
 
 `<?php`
@@ -22,3 +22,8 @@ In the above example MyMethodIdentifier "is bound by" a closure while the use of
 
 Amazing, isn't it?
 It works, because we can use ->{'any?String'} curly brace to __call overloading methods while using invalid method identifiers. This enables php scripts to work with other or own syntax stylers.
+
+## Method j - Singleton getter
+Overloaded callables of frdl\webfan\App will return $this or self::God() to prepare for Lambada syntax style.
+The (at this point of development) most important class, the autoloader **frdl\webfan\Autoloading\SourceLoader**  provides the method "j" returning \webfan\App::God().
+Each class of this shamework SHOULD provide the method "j". This method MUST return the singletone instance of \webfan\App.
