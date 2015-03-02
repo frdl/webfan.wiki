@@ -3,17 +3,19 @@ The class [frdl\webfan\App](https://github.com/frdl/webfan/blob/master/lib/frdl/
 
 `<?php`
 
-`frdl\webfan\App::God()`
+`frdl\webfan\App::God()
 
-`->{'$'}('MyMethodIdentifier', 
+->{'$'}('MyMethodIdentifier', 
  
-            (function($arg){$a = func_get_args(); echo $a[0];}) )`
+            (function($arg){$a = func_get_args(); echo $a[0];}) )
 
-`-> {'MyMethodIdentifier'}('Hello world')`
+-> {'MyMethodIdentifier'}('Hello world')
 
-`->{'$'}('-i!', array( new \webfan\Install(),'run'))`
+->{'$'}('-i!', array( new \webfan\Install(),'run'))
 
-`->{'-i!'}() `
+->{'-i!'}() 
+
+`
 
 
 # Conventions
