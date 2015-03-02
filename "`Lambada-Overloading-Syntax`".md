@@ -1,4 +1,4 @@
-# Lambada Overloading Syntax Conventions
+# Introduction
 The class [frdl\webfan\App](https://github.com/frdl/webfan/blob/master/lib/frdl/webfan/App.php) supports the following construct by method overloading:
 
 `<?php`
@@ -14,6 +14,7 @@ The class [frdl\webfan\App](https://github.com/frdl/webfan/blob/master/lib/frdl/
 `->{'-i!'}() `
 `//...`
 
+# Conventions
 
 ## Shortcuts
 '$' is a pre-defined **shortcut** , defined in the App constructor by the the method frdl\webfan\App->addShortCut().
