@@ -28,7 +28,7 @@ Callable could be e.g. a closure or a callable (array or string syntax).
 In the above example MyMethodIdentifier "is bound by" a closure while the use of the stupid method identifier -i! will call new \ExampleNamespace\ExampleClass() -> run() .
 
 Amazing, isn't it?
-It works, because we can use ->{'any?String'} curly brace to __call overloading methods while using invalid method identifiers. This enables php scripts to work with other or own syntax stylers.
+It works, because we can use ->**{'**any?S!ring<=>-||-**'}** curly brace to __call overloading methods while using invalid method identifiers. This enables php scripts to work with other or own syntax stylers.
 
 ## Method j - Singleton getter
 Overloaded callables of frdl\webfan\App will return $this or self::God() to prepare for Lambada syntax style.
@@ -54,3 +54,17 @@ Indeed, one COULD say this was developed as for its own sake, here are some pro-
 + Build in special parsing logic when/by calling overloaded methods?
 + Build a LINQ provider ("Language integrated query"), 
   e.g. aSQL (ToDo) https://github.com/frdl/webfan/tree/master/lib/frdl/aSQL
++ Build a language converter when/by calling overloaded methods?
+     E.g. javascript/jquery:
+
+  namespace frdl\webfan;
+
+        class jQuery extends App{
+               public function __call($name, $arguments){
+    	             if($name !== '$' && substr($name,0,1) === '$'){
+                           //... insert jQuery interpreters/parsing flows...
+                      }
+               }
+           }
+
+             jQuery::God()->{'$("#body").load("myFile.html").'}($arguments);
