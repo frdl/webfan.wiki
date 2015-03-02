@@ -13,3 +13,12 @@ The class [frdl\webfan\App](https://github.com/frdl/webfan/blob/master/lib/frdl/
 `->{'$'}('-i!', array( new \webfan\Install(),'run'))`
 `->{'-i!'}() `
 `//...`
+
+'$' is a pre-defined **shortcut** , defined in the App constructor by the the method frdl\webfan\App->addShortCut().
+The addShortCut method adds a callback to the overloading function mapping of the App class.
+It expects two parameters: The method fn and a callable.
+Callable could be e.g. a closure or a callable (array or string syntax).
+In the above example MyMethodIdentifier "is bound by" a closure while the use of the stupid method identifier -i! will call new \webfan\Install() -> run() .
+
+Amazing, isn't it?
+It works, because we can use ->{'any?String'} curly brace to __call overloading methods while using invalid method identifiers. This enables php scripts to work with other or own syntax stylers.
