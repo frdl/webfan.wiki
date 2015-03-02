@@ -1,6 +1,7 @@
 # Aliasing map
 This package uses "**classes aliasing as a plugin system possibility**".
 
+
 **Flow:**
 [frdl\webfan\App](https://github.com/frdl/webfan/blob/master/lib/frdl/webfan/App.php) defines a set of class alias names which SHOULD be used among the implementations.
 This shamework MAY provide a set of default classes associated with the alias names.
