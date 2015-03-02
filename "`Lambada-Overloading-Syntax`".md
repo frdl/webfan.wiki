@@ -3,7 +3,7 @@ The class [frdl\webfan\App](https://github.com/frdl/webfan/blob/master/lib/frdl/
 
 `<?php`
 
-`frdl\webfan\App::God()
+frdl\webfan\App::God()
 
 ->{'$'}('MyMethodIdentifier', 
  
