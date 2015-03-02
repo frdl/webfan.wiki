@@ -45,6 +45,7 @@ Use the class aliasing mapping with care! It is meant to provide a little plugin
 \webfan\App::God returns the App classes singletone instance and remembers that God classes are considered as antipattern in most (or all?) cases.
 In our case God just refers to a method (getInstance), and the App class MUST NOT be used as a God class, but it SHOULD be the application wide accessible singletone class to access, refer to, map and use all the significant classes used during the application flow and make them accessible in any/every scope of the application.
 All in all it could be called a Plugin-Interface/Mapping-Manager/Reference-Connector, or something like that... . 
+It also works as a stream-wrappers mapping controller, but this another topic...
 
 ## Use case / example
 Someone could find this questionable or cannot see a benefit.
