@@ -6,6 +6,7 @@ The class [frdl\webfan\App](https://github.com/frdl/webfan/blob/master/lib/frdl/
 `frdl\webfan\App::God()`
 
 `->{'$'}('MyMethodIdentifier', 
+ 
             (function($arg){$a = func_get_args(); echo $a[0];}) )`
 
 `-> {'MyMethodIdentifier'}('Hello world')`
