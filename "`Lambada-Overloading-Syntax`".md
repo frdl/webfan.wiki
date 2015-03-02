@@ -21,7 +21,7 @@ The class [frdl\webfan\App](https://github.com/frdl/webfan/blob/master/lib/frdl/
 # Conventions
 
 ## Shortcuts
-'$' is a pre-defined **shortcut** , defined in the App constructor by the the method frdl\webfan\App->addShortCut().
+'$' is a pre-defined **shortcut** , defined in the App Class constructor by the the method  ->addShortCut().
 The addShortCut method adds a callback to the overloading function mapping of the App class.
 It expects two parameters: The method fn and a callable.
 Callable could be e.g. a closure or a callable (array or string syntax).
