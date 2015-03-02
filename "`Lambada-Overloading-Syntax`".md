@@ -1,21 +1,22 @@
 # Introduction (WTF)
 The class [frdl\webfan\App](https://github.com/frdl/webfan/blob/master/lib/frdl/webfan/App.php) supports the following construct:
 
-` 
-      <?php
+` `
+      `<?php`
 
-       frdl\webfan\App::God()
+       `frdl\webfan\App::God()`
 
-       ->{'$'}('MyMethodIdentifier', 
+       `->{'$'}('MyMethodIdentifier', `
  
-            (function($arg){$a = func_get_args(); echo $a[0];}) )
+            `(function($arg){$a = func_get_args(); echo $a[0];}) )`
 
-       -> {'MyMethodIdentifier'}('Hello world')
+       `-> {'MyMethodIdentifier'}('Hello world')`
 
-      ->{'$'}('-i!', array( new \ExampleNamespace\ExampleClass(),'run'))
+      `->{'$'}('-i!', array( new \ExampleNamespace\ExampleClass(),'run'))`
 
-      ->{'-i!'}() 
-`
+      `->{'-i!'}() `
+
+
 [See /tests/Hello.World-Special.Syntax.ability.php](https://github.com/frdl/webfan/blob/master/tests/Hello.World-Special.Syntax.ability.php)
 
 
