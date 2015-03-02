@@ -1,5 +1,5 @@
 # Application Composer
-[Installation](https://github.com/frdl/webfan/wiki/Installation)
+"Installation":https://github.com/frdl/webfan/wiki/Installation
 
 
 
