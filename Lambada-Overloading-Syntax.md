@@ -14,6 +14,8 @@ The class [frdl\webfan\App](https://github.com/frdl/webfan/blob/master/lib/frdl/
 `->{'-i!'}() `
 `//...`
 
+
+## Shortcuts
 '$' is a pre-defined **shortcut** , defined in the App constructor by the the method frdl\webfan\App->addShortCut().
 The addShortCut method adds a callback to the overloading function mapping of the App class.
 It expects two parameters: The method fn and a callable.
@@ -27,3 +29,9 @@ It works, because we can use ->{'any?String'} curly brace to __call overloading 
 Overloaded callables of frdl\webfan\App will return $this or self::God() to prepare for Lambada syntax style.
 The (at this point of development) most important class, the autoloader **frdl\webfan\Autoloading\SourceLoader**  provides the method "j" returning \webfan\App::God().
 Each class of this shamework SHOULD provide the method "j". This method MUST return the singletone instance of \webfan\App.
+
+
+Avoid rough-handling the overloading system, better refer to another classes callable than to extend the App class itself.
+Use the class aliasing mapping with care! It is meant to provide a little plugin mechanism:
++ Alias names SHOULD be defined by the core and not implementation code!
++ The plugged real existing class should implement an certain interface or extend a certain abstract or wrapping class. 
