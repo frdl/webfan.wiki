@@ -13,15 +13,27 @@ The frdl/webfan team SHOULD provide interfaces to implement and/or abstract clas
 ## Aliasing map
 
 **Autoloader**
+
 Alias:            webfan\Loader
+
 Default class:    frdl\webfan\Autoloading\SourceLoader          (pre-defined in App class)
 
+
+
 **Application Global Connector**
+
 Alias:            webfan\App
+
 Default class:    frdl\webfan\App                               (pre-defined in App class)
 
+
+
 **CLI cmd processor**
+
 Alias:            webfan\Terminal
+
 Default class:    frdl\aSQL\Engines\Terminal\aSQLCommand        (to define in mapping)
+
+
 
 
