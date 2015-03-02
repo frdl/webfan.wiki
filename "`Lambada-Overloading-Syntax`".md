@@ -1,7 +1,7 @@
 # Introduction (WTF)
 The class [frdl\webfan\App](https://github.com/frdl/webfan/blob/master/lib/frdl/webfan/App.php) supports the following construct:
 
-`<?php`
+    `<?php`
 
 frdl\webfan\App::God()
 
@@ -57,7 +57,7 @@ Indeed, one COULD say this was developed as for its own sake, here are some pro-
 + Build a language converter when/by calling overloaded methods?
      E.g. javascript/jquery:
 
-  namespace frdl\webfan;
+      namespace frdl\webfan;
 
         class jQuery extends App{
                public function __call($name, $arguments){
