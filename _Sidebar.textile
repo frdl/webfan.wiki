@@ -10,4 +10,4 @@ Application Building
 
 *Components*
 "Command line processor":https://github.com/frdl/webfan/wiki/CLI
-"Autoloader":https://github.com/frdl/webfan/wiki/Autoloading
+"Autoloader psr-4,classMapping,RPC":https://github.com/frdl/webfan/wiki/Autoloading
