@@ -3,7 +3,7 @@
 
 
 ## Command line processor
-The [command line parser](https://github.com/frdl/webfan/blob/master/lib/frdl/aSQL/Engines/Terminal/CLI.php) is also published and documented as package "aSQL CLI" via [Phpclasses.org](http://webfan.users.phpclasses.org/package/9018-PHP-Parse-and-extract-a-command-line-arguments-string.html).
+The [command line parser](https://github.com/frdl/webfan/blob/master/lib/frdl/aSQL/Engines/Terminal/CLI.php) is also published and documented as package "aSQL CLI" via [Phpclasses.org](http://www.phpclasses.org/package/9018-PHP-Parse-and-extract-a-command-line-arguments-string.html).
 
 > This class can parse and extract a command line arguments string.
 
