@@ -91,5 +91,5 @@ Indeed, one COULD say this was developed as for its own sake, here are some pro-
 ## Pre-defined and custom syntax
 As you can see in [frdl\webfan\App::_fnCallback](https://github.com/frdl/webfan/blob/master/lib/frdl/webfan/App.php) there is a pre-defined method-name parser:
 + "." - Dot is interpreted as namespace separator "\"
-+ "->" will split the methodname into class->method and return the corresponding callable array [ array($class,$method) ].
-+ "::" will split the methodname into class::method and return the corresponding callable string to call an (overloaded) static method [ "class::method" ]
++ The first occurrence of "->" will split the methodname into class->method and return the corresponding callable array [ array($class,$method) ].
++ The first occurrence of "::" will split the methodname into class::method and return the corresponding callable string to call an (overloaded) static method [ "class::method" ]
