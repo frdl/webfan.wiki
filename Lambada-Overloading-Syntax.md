@@ -65,6 +65,7 @@ Indeed, one COULD say this was developed as for its own sake, here are some pro-
   e.g. aSQL (ToDo) https://github.com/frdl/webfan/tree/master/lib/frdl/aSQL
 + Build a language converter when/by calling overloaded methods?
      E.g. javascript/jquery:
++ Dynamic Code Extensions
 
 `     
 
