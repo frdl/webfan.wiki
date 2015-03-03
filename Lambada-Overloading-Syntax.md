@@ -66,6 +66,7 @@ Indeed, one COULD say this was developed as for its own sake, here are some pro-
 + Build a language converter when/by calling overloaded methods?
      E.g. javascript/jquery:
 + Dynamic Code Extensions
++ For instance it allows to dynamically add "anything" to the [classes access wrapper management (App class)](https://github.com/frdl/webfan/blob/master/lib/frdl/webfan/App.php) 
 
 `     
 
