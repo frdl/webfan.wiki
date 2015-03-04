@@ -7,8 +7,8 @@ Project Status: **pre-release (0.9.9)**
 * Website Framework
 
 
-### Download
+### Get It...!
 
-[Get latest...](https://github.com/frdl/webfan)
+**[Installation or download](https://github.com/frdl/webfan/wiki/Installation)**
 
-[Get stables...](https://github.com/frdl/webfan/releases)
+
