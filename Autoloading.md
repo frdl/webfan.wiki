@@ -15,18 +15,19 @@ The [frdl\webfan\Autoloading\SourceLoader](https://github.com/frdl/webfan/blob/m
 
 
 ### Disable Remote Autoloader
-`<?php
-//...
-/**
-*
-* Disable remote autoloading:
-*
-**/
+`
+    <?php
+    //...
+    /**
+    *
+    * Disable remote autoloading:
+    *
+    **/
 
-webfan\Loader::top()
-          ->  unregister(array(webfan\Loader::top(),'autoloadClassFromServer'))
-  ;
+    webfan\Loader::top()
+              ->  unregister(array(webfan\Loader::top(),'autoloadClassFromServer'))
+       ;
 
-//...
-?>`
+     //...
+    ?>`
 
