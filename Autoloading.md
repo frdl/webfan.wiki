@@ -16,7 +16,6 @@ The [frdl\webfan\Autoloading\SourceLoader](https://github.com/frdl/webfan/blob/m
 
 ### Disable Remote Autoloader
 `
-
     <?php
 
     //...
