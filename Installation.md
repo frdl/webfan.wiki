@@ -13,5 +13,5 @@ You MAY specify a repository, like for instance "webfan" or "frdl" in the settin
 
 ***
 # Donwload source code
-[Get latest ...](https://github.com/frdl/webfan/archive/master.zip)
-[Get stable versions...](https://github.com/frdl/webfan/releases)
+* [Get latest ...](https://github.com/frdl/webfan/archive/master.zip)
+* [Get stable versions...](https://github.com/frdl/webfan/releases)
