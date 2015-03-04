@@ -1,4 +1,5 @@
-# frdl/webfan 
+# frdl/webfan
+### Application Composer
 create websites, developing projects, compose applications
 
 # Installation and Usage
