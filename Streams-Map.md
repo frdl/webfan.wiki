@@ -1,7 +1,4 @@
 # Stream mapping:
-**Protocoll**      **Top Level Domain**   **Stream Wrapper**   
-**Example**                               
-**Purpose**
 
 * **webfan**            code                   webfan\Loader   
   _**webfan://frdl.webfan.App.code**_            
