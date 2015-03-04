@@ -9,6 +9,6 @@ Project Status: **pre-release (0.9.9)**
 
 ### Get It...!
 
-**[Installation or download](https://github.com/frdl/webfan/wiki/Installation)**
+**[Installation or download...](https://github.com/frdl/webfan/wiki/Installation)**
 
 
