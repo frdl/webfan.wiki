@@ -7,7 +7,7 @@
 Package Installation
 Application Building
 "Autoloading":https://github.com/frdl/webfan/wiki/Autoloading
-"Lambada Overloading Syntax":https://github.com/frdl/webfan/wiki/Lambada-Overloading-Syntax
+"Lamb@da Overloading Syntax":https://github.com/frdl/webfan/wiki/Lambada-Overloading-Syntax
 "Aliasing":https://github.com/frdl/webfan/wiki/Aliasing
 
 *Components*
