@@ -2,6 +2,7 @@
 
 *Application Composer*
 "Installation":https://github.com/frdl/webfan/wiki/Installation
+"API":https://github.com/frdl/webfan/wiki/API
 
 *Features*
 Package Installation
