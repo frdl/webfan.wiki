@@ -1,3 +1,5 @@
+[Wiki Home](https://github.com/frdl/webfan/wiki)
+
 *Application Composer*
 "Installation":https://github.com/frdl/webfan/wiki/Installation
 
