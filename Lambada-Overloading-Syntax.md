@@ -1,7 +1,7 @@
 # "`Lamb@da Overloading Syntax`"
 
 # Introduction (WTF)
-The class [frdl\webfan\App](https://github.com/frdl/webfan/blob/master/lib/frdl/webfan/App.php) supports the following construct:
+The class [frdl\webfan\App](https://github.com/frdl/webfan/blob/master/.ApplicationComposer/lib/frdl/webfan/App.php) supports the following construct:
 
 ` 
       <?php
@@ -62,11 +62,11 @@ Indeed, one COULD say this was developed as for its own sake, here are some pro-
 + Differentiate declared and overloaded methods.
 + Build in special parsing logic when/by calling overloaded methods?
 + Build a LINQ provider ("Language integrated query"), 
-  e.g. aSQL (ToDo) https://github.com/frdl/webfan/tree/master/lib/frdl/aSQL
+  e.g. aSQL (ToDo) https://github.com/frdl/webfan/tree/master/.ApplicationComposer/lib/frdl/aSQL
 + Build a language converter when/by calling overloaded methods?
      E.g. javascript/jquery:
 + Dynamic Code Extensions
-+ For instance it allows to dynamically add "anything" to the [classes access wrapper management (App class)](https://github.com/frdl/webfan/blob/master/lib/frdl/webfan/App.php) 
++ For instance it allows to dynamically add "anything" to the [classes access wrapper management (App class)](https://github.com/frdl/webfan/blob/master/.ApplicationComposer/lib/frdl/webfan/App.php) 
 
 `     
 
@@ -89,7 +89,7 @@ Indeed, one COULD say this was developed as for its own sake, here are some pro-
 
 
 ## Pre-defined and custom syntax
-As you can see in [frdl\webfan\App::_fnCallback](https://github.com/frdl/webfan/blob/master/lib/frdl/webfan/App.php) there is a pre-defined method-name parser:
+As you can see in [frdl\webfan\App::_fnCallback](https://github.com/frdl/webfan/blob/master/.ApplicationComposer/lib/frdl/webfan/App.php) there is a pre-defined method-name parser:
 + "." - Dot is interpreted as namespace separator "\"
 + The first occurrence of "->" will split the methodname into class->method and return the corresponding callable array [ array($class,$method) ].
 + The first occurrence of "::" will split the methodname into class::method and return the corresponding callable string to call an (overloaded) static method [ "class::method" ]
