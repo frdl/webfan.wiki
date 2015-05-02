@@ -6,6 +6,8 @@
    * Call __autoload function
    * Autoload from remote server
 * [Components Access Wrapper](https://github.com/frdl/webfan/blob/master/.ApplicationComposer/lib/frdl/webfan/App.php)
+   * [Lamb@da Overloading Syntax](https://github.com/frdl/webfan/wiki/Lambada-Overloading-Syntax)
+   * [Dynamic Class Alias Mappings](https://github.com/frdl/webfan/wiki/Aliasing)
 * [Command line processor](https://github.com/frdl/webfan/wiki/CLI)
 * [String Validator](http://frdl.github.io/webfan/demo/valFormats.html)
 
