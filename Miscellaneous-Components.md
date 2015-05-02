@@ -1,5 +1,5 @@
-The project provides several reusable components. Some of them are listed on this page.
-Tipp: You can review and rate or vote for some of this components, leave a feedback or ask for support, and find even more useful php components on the [phpclasses repository](http://webfan.users.phpclasses.org/browse/author/948304.html).
+The project provides several reusable **components**. Some of them are listed on this page.
+**Tipp:** You can review and rate or vote for some of this components, leave a feedback or ask for support, and find even more useful php components on the [phpclasses repository](http://webfan.users.phpclasses.org/browse/author/948304.html).
 
 * [Autoloader SourceLoader](https://github.com/frdl/webfan/wiki/Autoloading)
    * Manage autoloading using several common strategies:
