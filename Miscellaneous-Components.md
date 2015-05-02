@@ -1,3 +1,5 @@
+The project provides several reusable components. Some of them are listed on this page.
+
 * [Autoloader SourceLoader](https://github.com/frdl/webfan/wiki/Autoloading)
    * Manage autoloading using several common strategies:
    * PSR-0
