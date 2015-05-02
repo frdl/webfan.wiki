@@ -11,8 +11,9 @@ The project provides several reusable components. Some of them are listed on thi
    * [Lamb@da Overloading Syntax](https://github.com/frdl/webfan/wiki/Lambada-Overloading-Syntax)
    * [Dynamic Class Alias Mappings](https://github.com/frdl/webfan/wiki/Aliasing)
 * [Command line processor](https://github.com/frdl/webfan/wiki/CLI)
+   * Parsing command lines, extracting commands, options, arguments, flags
+   * Editing the command line parameters
+   * Rebuild command line from parameters
 * [String Validator](http://frdl.github.io/webfan/demo/valFormats.html)
-
    * Validate strings of several formats
-
    * Convert, filter and alter from/to some formats  
