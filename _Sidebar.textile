@@ -12,6 +12,7 @@ Application Building
 "Aliasing":https://github.com/frdl/webfan/wiki/Aliasing
 
 *Components*
+"Components...":https://github.com/frdl/webfan/wiki/Miscellaneous-Components
 "Command line processor":https://github.com/frdl/webfan/wiki/CLI
 "Autoloader SourceLoader":https://github.com/frdl/webfan/wiki/Autoloading
 "Components Access Wrapper":https://github.com/frdl/webfan/blob/master/.ApplicationComposer/lib/frdl/webfan/App.php
