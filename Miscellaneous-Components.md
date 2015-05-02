@@ -1,5 +1,5 @@
 * [Autoloader SourceLoader](https://github.com/frdl/webfan/wiki/Autoloading)
-   Manage autoloading using several common strategies:
+   * Manage autoloading using several common strategies:
    * PSR-0
    * PSR-4
    * Class Mapping
