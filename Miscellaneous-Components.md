@@ -1,4 +1,10 @@
 * [Autoloader SourceLoader](https://github.com/frdl/webfan/wiki/Autoloading)
+   Manage autoloading using several common strategies:
+   * PSR-0
+   * PSR-4
+   * Class Mapping
+   * Call __autoload function
+   * Autoload from remote server
 * [Components Access Wrapper](https://github.com/frdl/webfan/blob/master/.ApplicationComposer/lib/frdl/webfan/App.php)
 * [Command line processor](https://github.com/frdl/webfan/wiki/CLI)
 * [String Validator](http://frdl.github.io/webfan/demo/valFormats.html)
