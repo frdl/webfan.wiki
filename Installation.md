@@ -17,3 +17,5 @@ You MAY specify a repository, like for instance "webfan" or "frdl" in the settin
 ***
 
 # ![Deutsch](http://www.webfan.de/images/language/flag-german.png) Installation und Benutzung
+* Laden Sie die _install.php_ oder _install.phar_ herunter indem Sie das Formular unter
+  http://www.webfan.de/install/ ausfüllen und absenden.
