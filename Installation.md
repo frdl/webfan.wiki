@@ -21,3 +21,8 @@ You MAY specify a repository, like for instance "webfan" or "frdl" in the settin
   http://www.webfan.de/install/ ausfüllen und absenden
 * Kopieren Sie die _install.php_ oder _install.phar_ auf Ihren Webserver in ein Verzeichnis
   welches online erreichbar ist
+* Öffnen Sie online die http://example.com/install.phar in Ihrem web-browser
+  In einigen Fällen ist der Web-Server nicht für das Ausführen von .phar Dateien
+  als php konfiguriert, in diesem Falle benennen Sie bitte die per FTP die
+   _install.phar_ nach _install.php_ um, **NACHDEM** Sie die Datei auf den Server hochgeladen haben!
+  Wenn Sie Zugriff auf die php.ini haben können Sie alternativ .phar Dateien von php parsen lassen.
