@@ -17,4 +17,9 @@ Application Building
 "Autoloader SourceLoader":https://github.com/frdl/webfan/wiki/Autoloading
 "Components Access Wrapper":https://github.com/frdl/webfan/wiki/Aliasing
 
+*Get Source Code*
+"Get latest ...":https://github.com/frdl/webfan/archive/master.zip
+"Get stable versions...":https://github.com/frdl/webfan/releases
+
+
 
