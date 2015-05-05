@@ -10,7 +10,7 @@
 * Open the online http://example.com/install.phar in your web-browser and run the installer. 
   In some cases the web-server is not configured to run .phar files, if so, please 
   rename _install.phar_ to _install.php_ by FTP, **AFTER** uploading to your server! 
-  If have access to php.ini you can make .phar files parsed by php also.
+  If you have access to php.ini you can make .phar files parsed by php also.
 
 ***
 
