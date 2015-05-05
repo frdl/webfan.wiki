@@ -1,9 +1,3 @@
-# Donwload source code
-* [Get latest ...](https://github.com/frdl/webfan/archive/master.zip)
-* [Get stable versions...](https://github.com/frdl/webfan/releases)
-
-***
-
 # ![English](http://www.webfan.de/images/language/flag-english.png) Installation and Usage
 * Download the _install.php_ or _install.phar_ by submitting the formular at http://www.webfan.de/install/
 * Copy the _install.php_ or _install.phar_ to a server directory accessible online
