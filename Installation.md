@@ -1,5 +1,4 @@
-![English](http://www.webfan.de/images/language/flag-english.png)
-# Installation and Usage
+# ![English](http://www.webfan.de/images/language/flag-english.png) Installation and Usage
 * Download the _install.php_ or _install.phar_ by submitting the formular at http://www.webfan.de/install/
 * Copy the _install.php_ or _install.phar_ to a server directory accessible online
 * Open the online http://example.com/install.phar in your web-browser and run the installer
@@ -17,5 +16,4 @@ You MAY specify a repository, like for instance "webfan" or "frdl" in the settin
 
 ***
 
-![Deutsch](http://www.webfan.de/images/language/flag-german.png)
-# Installation und Benutzung
+# ![Deutsch](http://www.webfan.de/images/language/flag-german.png) Installation und Benutzung
