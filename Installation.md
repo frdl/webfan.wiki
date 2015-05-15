@@ -8,7 +8,7 @@
 
 ***
 
-# ![Deutsch](http://www.webfan.de/images/language/flag-german.png) Installation und Benutzung
+# ![deutsch](http://www.webfan.de/images/language/flag-german.png) Installation und Benutzung
 * Laden Sie die _install.php_ oder _install.phar_ herunter indem Sie das Formular unter
   http://www.webfan.de/install/ ausfüllen und absenden
 * Kopieren Sie die _install.php_ oder _install.phar_ auf Ihren Webserver in ein Verzeichnis
@@ -18,3 +18,14 @@
   als php konfiguriert, in diesem Falle benennen Sie bitte die per FTP die
    _install.phar_ nach _install.php_ um, **NACHDEM** Sie die Datei auf den Server hochgeladen haben!
   Wenn Sie Zugriff auf die php.ini haben können Sie alternativ .phar Dateien von php parsen lassen.
+
+
+# ![français](http://www.webfan.de/images/language/flag-french.png) Installation et utilisation
+* Télécharger _install.php_ ou _install.phar_ en remplissant le formulaire ici :
+  http://www.webfan.de/install/
+* Copier _install.php_ ou _install.phar_ dans le répertoire d'un serveur accessible en ligne
+* Entrer l'adresse http://example.com/install.phar dans votre navigateur et lancez l'installateur.
+  Dans certains cas le server web n'est pas configuré pour lancer des fichiers .phar, 
+  dans ce cas, merci de renommer install.phar en install.php par FTP, après l'avoir envoyé sur votre
+  serveur. Si vous avez accès à php.ini vous pouvez aussi faire en sorte que les fichiers .php soit   
+  interprétés par php.
