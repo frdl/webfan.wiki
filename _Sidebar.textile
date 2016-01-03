@@ -1,4 +1,5 @@
 *"Home":https://github.com/frdl/webfan/wiki*
+"Troubleshooting":https://github.com/frdl/webfan/wiki/Troubleshooting
 
 *Application Composer*
 "Installation":https://github.com/frdl/webfan/wiki/Installation
